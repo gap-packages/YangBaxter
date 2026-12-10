@@ -1,6 +1,8 @@
 #!/bin/sh
 # This file is executed by the `release` script from
 # https://github.com/gap-system/ReleaseTools
+set -e
 
 # compress data files
-gzip -9 -n data/*
+# libdeflate's best level writes standard gzip, smaller than gzip's
+libdeflate-gzip -12 data/*
