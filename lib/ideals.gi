@@ -449,7 +449,7 @@ InstallMethod(IsSemiprimeIdeal, "for an ideal of a skew brace", [IsSkewbrace and
 end);
 
 InstallMethod(SemiprimeIdeals, "for a skew brace", [IsSkewbrace], function(obj)
-  return Filtered(Ideals(obj), x->IsPrimeIdeal(x));
+  return Filtered(Ideals(obj), x->IsSemiprimeIdeal(x));
 end);
 
 InstallMethod(IntersectionOfTwoIdeals, "for ideals of a skew brace", [IsSkewbrace and IsIdealInParent, IsSkewbrace and IsIdealInParent], function(ideal1, ideal2)
