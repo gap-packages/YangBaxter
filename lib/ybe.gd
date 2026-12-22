@@ -75,7 +75,7 @@ DeclareProperty("IsInvolutive", IsYB);
 DeclareProperty("IsBiquandle", IsYB);
 
 #! @Arguments X
-#! @Returns true if the involutive solutions is indecomposable
+#! @Returns true if the involutive solution is indecomposable
 #! @Description 
 DeclareProperty("IsIndecomposable", IsYB);
 

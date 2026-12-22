@@ -7,7 +7,7 @@
 #! are two (not necessarily abelian) groups such that
 #! the compatibility $a\circ (b+c)=a\circ b-a+a\circ c$ holds
 #! for all $a,b,c\in A$.
-#! Ones proves that the map $\lambda\colon (A,\circ)\to\mathrm{Aut}(A,+)$, $a\mapsto\lambda_a(b)$, 
+#! One proves that the map $\lambda\colon (A,\circ)\to\mathrm{Aut}(A,+)$, $a\mapsto\lambda_a(b)$, 
 #! $\lambda_a(b)=-a+a\circ b$, is a group homomorphism.
 #! Notation: For $a,b\in A$, we write $a*b=\lambda_a(b)-b$.
 DeclareCategory("IsSkewbrace", IsAttributeStoringRep);
@@ -166,7 +166,7 @@ DeclareOperation("DirectProductOp", [IsList, IsSkewbrace]);
 DeclareProperty("IsTwoSided", IsSkewbrace);
 
 #! @Arguments obj
-#! @Returns <A>true</A> if the group is the automorphism group of a skew braces, <A>false</A> otherwise
+#! @Returns <A>true</A> if the group is the automorphism group of a skew brace, <A>false</A> otherwise
 #! @Description
 #! 
 #! @ExampleSession
