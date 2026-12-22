@@ -1,10 +1,10 @@
 Quickstart guide for parallel braces enumeration with SCSCP package
 
-The file `count.g` is the original file containing `AllSkewbraces` 
+The file `count.g` is the original file containing the `AllSkewbraces` 
 function which calculates skew braces enumerating all groups of a 
 given order.
 
-It was extended by `AllSkewbracesByGroupId` function which takes one
+It was extended by the `AllSkewbracesByGroupId` function which takes one
 group id `[size,nr]` and produces all skew braces that originate from
 that group id.
 
@@ -16,11 +16,11 @@ To set up parallel distributed calculation do the following:
 1. Edit server configuration file `myserver.g` as needed (e.g. to
 update filenames and paths).
 
-2. Edit part 1 of the `gapd.sh` script to update the way how GAP 
+2. Edit part 1 of the `gapd.sh` script to update the way GAP 
 starts and the location of the server configuration file.
 
 3. Edit `gapfarm.sh` script to specify GAP workers, each listening
-to a specific port. The number of workers depend on the number of
+to a specific port. The number of workers depends on the number of
 cores on your computer.
 
 4. Start GAP workers with
