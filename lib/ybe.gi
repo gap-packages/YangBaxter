@@ -318,6 +318,10 @@ InstallMethod(MultipermutationLevel,
   function(obj)
   local r,s,l;
 
+  if Size(obj) = 1 then
+    return 0;
+  fi;
+  
   l := 0;
   r := ShallowCopy(obj);
 
